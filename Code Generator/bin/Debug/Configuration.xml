@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<connections>
+  <connection key="184.168.194.68=>[SATECH]" value="Server=184.168.194.68;uid=SatechAdmin;pwd=Satech123Admin;Database=SATECH"/>
+  <connection key="SatechPC=>[SATECH]" value="Data Source=SatechPC;Integrated Security=SSPI;Initial Catalog=SATECH;"/>
+  <connection key="SAJJAD-PC=>[CompuSOFT_Fuluus]" value="Data Source=SAJJAD-PC;Integrated Security=SSPI;Initial Catalog=CompuSOFT_Fuluus;"/>
+  <connection key="SAJJAD-PC=>[NIPE-SOFT]" value="server=SAJJAD-PC;Integrated Security=SSPI;Database=NIPE-SOFT"/>
+  <connection key="SAJJAD-PC=>[SG2P]" value="server=SAJJAD-PC;Database=SG2P;uid=sa;pwd=sa"/>
+  <connection key="SAJJAD-PC=>[ERP_BL]" value="server=SAJJAD-PC;Integrated Security=SSPI;Database=ERP_BL"/>
+  <connection key="SAJJAD-PC=>[STC]" value="Server=SAJJAD-PC;Integrated Security=SSPI;Database=STC"/>
+  <connection key="SAJJAD-PC=>[MIS_DB]" value="Server=SAJJAD-PC;Integrated Security=SSPI;Database=MIS_DB"/>
+  <connection key="72.9.150.20=>[sendgift]" value="Server=helix2.hostingmadeeasy.com;uid=sendgift;pwd=Uy%73%ta;Database=sendgift"/>
+  <connection key="72.9.150.20=>[NIPE-EDU]" value="Server=helix2.hostingmadeeasy.com;uid=nipeeducom;pwd=nip%123#22;Database=nipeeducom"/>
+</connections>

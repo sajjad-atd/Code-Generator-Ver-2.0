@@ -1,0 +1,66 @@
+C:\Documents and Settings\Administrator\my documents\visual studio 2010\Projects\Code Generator\Code Generator\obj\x86\Debug\Code Generator.exe
+C:\Documents and Settings\Administrator\my documents\visual studio 2010\Projects\Code Generator\Code Generator\obj\x86\Debug\Code Generator.pdb
+G:\Code Generator\Code Generator\obj\x86\Debug\Code Generator.exe
+G:\Code Generator\Code Generator\obj\x86\Debug\Code Generator.pdb
+G:\Code Generator\Code Generator\bin\Debug\Code Generator.exe
+G:\Code Generator\Code Generator\bin\Debug\Code Generator.pdb
+G:\Code Generator\Code Generator\obj\x86\Debug\ResolveAssemblyReference.cache
+G:\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.frmTableViewer.resources
+G:\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.mainMdi.resources
+G:\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.Properties.Resources.resources
+G:\Code Generator\Code Generator\obj\x86\Debug\GenerateResource.read.1.tlog
+G:\Code Generator\Code Generator\obj\x86\Debug\GenerateResource.write.1.tlog
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code Generator.exe
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code Generator.pdb
+G:\My Progames\Code Generator\Code Generator\bin\Debug\Code Generator.exe
+G:\My Progames\Code Generator\Code Generator\bin\Debug\Code Generator.pdb
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\ResolveAssemblyReference.cache
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.frmTableViewer.resources
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.mainMdi.resources
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.Properties.Resources.resources
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\GenerateResource.read.1.tlog
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\GenerateResource.write.1.tlog
+G:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.frmAddColumn.resources
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code Generator.exe
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code Generator.pdb
+D:\My Progames\Code Generator\Code Generator\bin\Debug\Code Generator.exe
+D:\My Progames\Code Generator\Code Generator\bin\Debug\Code Generator.pdb
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.frmAddColumn.resources
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.frmTableViewer.resources
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.mainMdi.resources
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.Properties.Resources.resources
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.frmQueryAnalyzer.resources
+D:\My Progames\Code Generator\Code Generator\obj\x86\Debug\Code_Generator.frmTableName.resources
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code Generator.exe
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code Generator.pdb
+D:\My Progames\Code Generator Ver 0.1\Code Generator\bin\Debug\Code Generator.exe
+D:\My Progames\Code Generator Ver 0.1\Code Generator\bin\Debug\Code Generator.pdb
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\ResolveAssemblyReference.cache
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmQueryAnalyzer.resources
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmAddColumn.resources
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmTableName.resources
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmTableViewer.resources
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.mainMdi.resources
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.Properties.Resources.resources
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.read.1.tlog
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.write.1.tlog
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.read.1301.tlog
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.read.1303.tlog
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.write.1301.tlog
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.read.1302.tlog
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.write.1302.tlog
+D:\My Progames\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\GenerateResource.write.1327.tlog
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code Generator.exe
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code Generator.pdb
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\bin\Debug\Code Generator.exe
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\bin\Debug\Code Generator.pdb
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmQueryAnalyzer.resources
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmAddColumn.resources
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmTableName.resources
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.frmTableViewer.resources
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.mainMdi.resources
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code_Generator.Properties.Resources.resources
+D:\Dropbox\Software Development\Code Generator Ver 0.1\Code Generator\obj\x86\Debug\Code Generator.csproj.GenerateResource.Cache
